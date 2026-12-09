@@ -152,8 +152,10 @@ hello@mogeny.com be the only contact detail. What was done:
 - **The "Who owns Mogeny" page** is the old About page (`/about/`, titled "About [owner], Owner of
   Mogeny LLC", with the question "Who owns Mogeny LLC?"). It is deleted and removed from the
   desktop menu, the phone menu, the footer, the home page link, the sitemap, llms.txt and the
-  structured data. `vercel.json` sends `/about` and `/about/...` to the home page (permanent
-  redirect), so old links do not 404. The About menu keeps How we work, Questions and answers and
+  structured data. `vercel.json` sends `/about`, `/about/` and anything under it to the home page
+  (permanent redirect), so old links do not 404. The rules include the trailing-slash forms
+  because the site adds a trailing slash before redirects run; without them the old address
+  showed the not-found page (checked live on 2026-12-09, then fixed). The About menu keeps How we work, Questions and answers and
   Company facts.
 - **`site.json`**: `owner` and `phone` are blank on purpose, and `privacy_rules` records the
   client's request so no later session adds them back. This overrides the call-button rules in
