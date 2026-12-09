@@ -3,13 +3,13 @@
     "name": "Mogeny",
     "known_as": "Mogeny",
     "legal_name": "Mogeny LLC",
-    "owner": "Kamila Piotrowicz",
+    "owner": "",
     "street": "",
     "city": "Chicago",
     "state": "IL",
     "postal_code": "",
     "country": "US",
-    "phone": "(773) 964-2446",
+    "phone": "",
     "email": "hello@mogeny.com",
     "website_current": "https://mogeny.com/",
     "timezone": "America/Chicago"
@@ -20,7 +20,8 @@
     "google_business_profile": "",
     "google_review_link": ""
   },
-  "hours": "Call or email any time to set up an introductory call",
+  "hours": "Email or send the form any time to set up an introductory call",
+  "privacy_rules": "Client request, 2026-12-09: the owner's name and the phone number are never shown anywhere on the site (copy, meta, structured data, llms.txt, sitemap, image names or alt text). No call or text buttons and no phone or text-message links. The only contact detail shown is hello@mogeny.com, plus the CRM form and chat widget. owner and phone are blank on purpose: do not research or fill them in. The About page was removed and /about/ redirects to the home page (vercel.json). This overrides the call-button rules in BRIEF.md and CLAUDE.md for this client.",
   "areas_served": [
     "Chicago, IL (in person and remote)",
     "Remote clients anywhere in the US"

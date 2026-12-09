@@ -524,7 +524,7 @@ a.card:hover h3 { color: var(--brass-ink); }
 @media (min-width: 960px) { .footer-cta { padding: 80px 0; } }
 .footer-cta h2 { color: var(--white); font-size: clamp(1.625rem, 1.3rem + 1.4vw, 2.375rem); }
 .footer-cta p { margin-top: 10px; }
-.footer-cta .btn-row .btn { flex-basis: 180px; }
+@media (min-width: 600px) { .footer-cta .btn-row .btn { flex-basis: 180px; } }
 .site-footer { background: var(--navy-deep); color: rgba(255, 255, 255, 0.78); padding: 64px 0 40px; font-size: var(--fs-small); }
 .site-footer a { color: rgba(255, 255, 255, 0.86); text-decoration: none; }
 .site-footer a:hover { color: var(--white); text-decoration: underline; }
@@ -546,9 +546,9 @@ a.card:hover h3 { color: var(--brass-ink); }
 .footer-legal-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .footer-disclaimer { color: rgba(255, 255, 255, 0.62); font-size: 0.8125rem; line-height: 1.6; }
 
-/* Mobile action bar: call left, contact middle, the CRM chat button right. Same size and level as the chat
+/* Mobile action bar: contact left, the CRM chat button right, mirrored. Same size and level as the chat
    button (measured from the widget: 58px, 20px from the bottom and side), icons only, over a soft blur.
-   The blur sits below the chat widget so its button stays sharp. The two buttons sit above the widget, whose
+   The blur sits below the chat widget so its button stays sharp. The contact button sits above the widget, whose
    invisible container spreads over the middle of the bar while its greeting bubble shows. */
 .mobile-blur {
   position: fixed; left: 0; right: 0; bottom: 0; height: var(--bar-h); z-index: 120; pointer-events: none;
@@ -564,9 +564,8 @@ a.card:hover h3 { color: var(--brass-ink); }
 }
 .round-btn .icon { width: 24px; height: 24px; }
 .round-btn:active { transform: scale(0.96); }
-.round-call { left: var(--bar-bottom); background: var(--green); color: var(--white); }
-.round-contact { left: 50%; margin-left: calc(var(--round) / -2); background: var(--navy); color: var(--white); }
-.round-call:hover, .round-contact:hover { color: var(--white); }
+.round-contact { left: var(--bar-bottom); background: var(--navy); color: var(--white); }
+.round-contact:hover { color: var(--white); }
 @media (max-width: 1099px) {
   .site-footer { padding-bottom: calc(40px + var(--bar-h)); }
 }
